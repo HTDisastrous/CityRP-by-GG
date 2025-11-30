@@ -1,0 +1,5 @@
+"cityrp_by_gg"
+{
+	"title"			"2000's City Roleplay"
+	"version"		"0.1"
+}
